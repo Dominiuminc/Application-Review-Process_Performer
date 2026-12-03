@@ -7229,7 +7229,7 @@
           "lib/net6.0-windows7.0/UiPathTeam.SharePoint.dll": {}
         }
       },
-      "YardiActivities/1.0.92": {
+      "YardiActivities/1.0.93": {
         "type": "package",
         "dependencies": {
           "UiPath.Excel.Activities": "[3.2.1]",
@@ -7242,15 +7242,15 @@
         },
         "runtime": {
           "lib/net8.0-windows7.0/YardiActivities.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_21136503.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_25145067.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_2715672.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_28282175.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_45057415.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_45256368.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_53381587.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_6059628.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_8058856.dll": {}
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_11740142.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_12796547.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_12862803.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_20848030.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_23252389.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_44534818.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_53912586.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_60148537.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_60293361.dll": {}
         },
         "contentFiles": {
           "contentFiles/any/any/_._": {
@@ -14318,7 +14318,7 @@
           "lib/net6.0-windows7.0/UiPathTeam.SharePoint.dll": {}
         }
       },
-      "YardiActivities/1.0.92": {
+      "YardiActivities/1.0.93": {
         "type": "package",
         "dependencies": {
           "UiPath.Excel.Activities": "[3.2.1]",
@@ -14331,15 +14331,15 @@
         },
         "runtime": {
           "lib/net8.0-windows7.0/YardiActivities.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_21136503.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_25145067.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_2715672.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_28282175.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_45057415.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_45256368.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_53381587.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_6059628.dll": {},
-          "lib/net8.0-windows7.0/YardiActivities_Expressions_8058856.dll": {}
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_11740142.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_12796547.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_12862803.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_20848030.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_23252389.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_44534818.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_53912586.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_60148537.dll": {},
+          "lib/net8.0-windows7.0/YardiActivities_Expressions_60293361.dll": {}
         },
         "contentFiles": {
           "contentFiles/any/any/_._": {
@@ -26566,10 +26566,10 @@
         "uipathteam.sharepoint.activities.nuspec"
       ]
     },
-    "YardiActivities/1.0.92": {
-      "sha512": "FizvT1fRPCBN9xwmFy0jOktG/+HqC4TXkdBzAtP/BK0WFDSGWXauDICsSqze6bts/urikl4A1cfPTsCDXy1b/g==",
+    "YardiActivities/1.0.93": {
+      "sha512": "nA1wQ8OWSF/ch6nvFcp/tfPWZHZI4qIuGoZsqxPib6PXp63irBquXHIb4ED5luKD1Myh4vIjmAkxPDuKRt/c4Q==",
       "type": "package",
-      "path": "yardiactivities/1.0.92",
+      "path": "yardiactivities/1.0.93",
       "files": [
         ".nupkg.metadata",
         "content/.project/PackageBindingsMetadata.json",
@@ -26694,16 +26694,16 @@
         "contentFiles/any/any/.objects/hjYp/boHv/xpV2/.metadata",
         "contentFiles/any/any/.objects/hjYp/boHv/xpV2/.type",
         "lib/net8.0-windows7.0/YardiActivities.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_21136503.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_25145067.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_2715672.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_28282175.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_45057415.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_45256368.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_53381587.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_6059628.dll",
-        "lib/net8.0-windows7.0/YardiActivities_Expressions_8058856.dll",
-        "yardiactivities.1.0.92.nupkg.sha512",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_11740142.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_12796547.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_12862803.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_20848030.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_23252389.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_44534818.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_53912586.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_60148537.dll",
+        "lib/net8.0-windows7.0/YardiActivities_Expressions_60293361.dll",
+        "yardiactivities.1.0.93.nupkg.sha512",
         "yardiactivities.nuspec"
       ]
     }
@@ -26725,7 +26725,7 @@
       "UiPath.UIAutomation.Activities >= 24.10.0 <= 24.10.0",
       "UiPath.WebAPI.Activities >= 2.3.2 <= 2.3.2",
       "UiPathTeam.SharePoint.Activities >= 2.0.3 <= 2.0.3",
-      "YardiActivities >= 1.0.92 <= 1.0.92"
+      "YardiActivities >= 1.0.93 <= 1.0.93"
     ]
   },
   "packageFolders": {
@@ -26819,7 +26819,7 @@
           "YardiActivities": {
             "include": "Runtime",
             "target": "Package",
-            "version": "[1.0.92, 1.0.92]"
+            "version": "[1.0.93, 1.0.93]"
           }
         },
         "runtimeIdentifierGraphPath": "C:\\Program Files\\UiPath\\Studio\\PortableRuntimeIdentifierGraph.json"
