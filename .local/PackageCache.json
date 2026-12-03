@@ -514,16 +514,16 @@
         "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.3.2\\lib/net6.0-windows7.0/UiPath.Web.Activities.dll",
         "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.3.2\\lib/net6.0-windows7.0/UiPath.Web.dll",
         "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.wordstonumbers\\1.0.0\\lib/netstandard2.0/Numsense.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_11740142.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_12796547.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_12862803.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_20848030.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_23252389.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_44534818.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_53912586.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_60148537.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_60293361.dll"
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_26584254.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_39247819.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_40905124.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_43649308.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_47845239.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_57812205.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_59758776.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_66754415.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_7256796.dll"
       ],
       "Path": "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\auditfindings_validation\\1.0.219"
     },
@@ -1073,7 +1073,7 @@
     {
       "Package": {
         "Id": "YardiActivities",
-        "Version": "1.0.93"
+        "Version": "1.0.96"
       },
       "Assemblies": [
         "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\automapper\\9.0.0\\lib/netstandard2.0/AutoMapper.dll",
@@ -1261,18 +1261,18 @@
         "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.vision\\4.4.0-preview\\lib/net6.0-windows7.0/UiPath.Vision.GoogleCloud.dll",
         "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.vision\\4.4.0-preview\\lib/net6.0-windows7.0/UiPath.Vision.Tesseract.dll",
         "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.vision\\4.4.0-preview\\lib/net6.0-windows7.0/UiPath.Vision.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_11740142.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_12796547.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_12862803.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_20848030.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_23252389.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_44534818.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_53912586.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_60148537.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib/net8.0-windows7.0/YardiActivities_Expressions_60293361.dll"
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_26584254.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_39247819.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_40905124.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_43649308.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_47845239.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_57812205.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_59758776.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_66754415.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib/net8.0-windows7.0/YardiActivities_Expressions_7256796.dll"
       ],
-      "Path": "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93"
+      "Path": "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96"
     }
   ],
   "Conflicts": [],
@@ -6846,7 +6846,7 @@
     },
     "YardiActivities": {
       "Id": "YardiActivities",
-      "Version": "1.0.93",
+      "Version": "1.0.96",
       "Dependencies": [
         {
           "Item1": "UiPath.Excel.Activities",
@@ -10422,21 +10422,21 @@
     {
       "Package": {
         "Id": "YardiActivities",
-        "Version": "1.0.93"
+        "Version": "1.0.96"
       },
       "Assemblies": [
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_11740142.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_12796547.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_12862803.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_20848030.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_23252389.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_44534818.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_53912586.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_60148537.dll",
-        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_60293361.dll"
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_26584254.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_39247819.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_40905124.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_43649308.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_47845239.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_57812205.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_59758776.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_66754415.dll",
+        "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96\\lib\\net8.0-windows7.0\\YardiActivities_Expressions_7256796.dll"
       ],
-      "Path": "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93"
+      "Path": "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.96"
     }
   ]
 }
