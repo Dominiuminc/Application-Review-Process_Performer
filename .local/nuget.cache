@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "sUV5g+iK5F1LcL0/3PAXexmOLSTXBDgHgZa17d9x1zH8VqxeU9oDxQa2R8v0zbvHhEiB3afnYwoYY7aCwQbyLg==",
+  "dgSpecHash": "AT35AastRAsy7WSIzT8r2GSY5vXkE8L4Sbfk1MQsOMdvBbJ+e2FHCpCds0W3Fho/5s+wedZ30xa2V8BT5XOQuw==",
   "success": true,
   "projectFilePath": "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\Documents\\Git\\Application-Review-Process_Performer\\.local\\",
   "expectedPackageFiles": [
@@ -342,7 +342,7 @@
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.webapi.activities.runtime\\2.3.2\\uipath.webapi.activities.runtime.2.3.2.nupkg.sha512",
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipath.wordstonumbers\\1.0.0\\uipath.wordstonumbers.1.0.0.nupkg.sha512",
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\uipathteam.sharepoint.activities\\2.0.3\\uipathteam.sharepoint.activities.2.0.3.nupkg.sha512",
-    "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.92\\yardiactivities.1.0.92.nupkg.sha512"
+    "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\yardiactivities\\1.0.93\\yardiactivities.1.0.93.nupkg.sha512"
   ],
   "logs": []
 }
