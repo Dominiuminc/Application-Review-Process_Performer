@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "zTsyAr7hlY7q3VAeQnOlZwpifRdDVF/4S9l9u0Lu4PfcoW865JklJjMW/+PnbH9MsrLeeunHheKTL8+EMRKI8g==",
+  "dgSpecHash": "S2bRRY18KdwFiXmibJhMZddnPxFSVWR4wSt8sv/SuNenZQxpSs4V2UkiAybBqq9DrY79NyxmcEqCVbv0fV3x3g==",
   "success": true,
   "projectFilePath": "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\Documents\\Git\\Application-Review-Process_Performer\\.local\\",
   "expectedPackageFiles": [
@@ -9,7 +9,7 @@
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\ashlingpartners.pdf\\2.20261027.3\\ashlingpartners.pdf.2.20261027.3.nupkg.sha512",
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\ashlingpartners.uipath.pdf.activities\\2.20261027.2\\ashlingpartners.uipath.pdf.activities.2.20261027.2.nupkg.sha512",
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\ashlingpartners.uipath.stringmatching.activities\\2.20261203.1\\ashlingpartners.uipath.stringmatching.activities.2.20261203.1.nupkg.sha512",
-    "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\auditfindings_validation\\1.0.229\\auditfindings_validation.1.0.229.nupkg.sha512",
+    "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\auditfindings_validation\\1.0.232\\auditfindings_validation.1.0.232.nupkg.sha512",
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\automapper\\9.0.0\\automapper.9.0.0.nupkg.sha512",
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\avalonedit\\6.1.3.50\\avalonedit.6.1.3.50.nupkg.sha512",
     "C:\\Users\\raluca.ilinca.AzureAI-Jump2\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
