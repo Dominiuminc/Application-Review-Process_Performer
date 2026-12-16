@@ -12,6 +12,7 @@
       "Path": "Main.xaml",
       "SortBy": 0,
       "VariablesSectionElementsOrder": [
+        "str_Outcome&State_3",
         "str_PDFFolder&Sequence_52",
         "arr_Subfolders&Sequence_53",
         "str_SDPDFFolderWithDate&Sequence_53",
@@ -87,6 +88,7 @@
         "str_PromptsFolder&Sequence_13"
       ],
       "ArgumentsSectionElementsOrder": [
+        "out_Outcome",
         "out_State",
         "in_DTClassificationMatrix",
         "in_TransactionItem",
@@ -243,6 +245,7 @@
         "ScreenshotPath&Sequence_17"
       ],
       "ArgumentsSectionElementsOrder": [
+        "in_Outcome",
         "in_BusinessException",
         "in_TransactionField1",
         "in_TransactionField2",
